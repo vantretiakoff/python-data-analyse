@@ -1,6 +1,5 @@
+# Группа 1520341 3Б 2 п/г
 # Третьяков Иван
-# Группа 1520341 
-# 3Б 2 п/г
 
 - [Лабораторная работа №1](https://github.com/vantretiakoff/python-data-analyse/tree/Лабораторная-работа-1)
 - [Лабораторная работа №2](https://github.com/vantretiakoff/python-data-analyse/tree/Лабораторная-работа-2)
